@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, Poppins, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-slate-950 text-white antialiased;
+}
+
+.glass {
+  @apply bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl;
+}
